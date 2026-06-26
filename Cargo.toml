@@ -1,0 +1,18 @@
+[package]
+name = "cloudiful-db-init"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Shared helpers for Rust PostgreSQL database initialization with SQLx migrations."
+readme = "README.md"
+repository = "https://github.com/cloudiful/db-init"
+homepage = "https://github.com/cloudiful/db-init"
+documentation = "https://docs.rs/cloudiful-db-init"
+keywords = ["sqlx", "postgres", "migrations", "database"]
+categories = ["database"]
+publish = ["crates-io"]
+
+[dependencies]
+anyhow = "1.0.103"
+dotenvy = "0.15.7"
+sqlx = { version = "0.9.0", features = ["migrate", "postgres", "runtime-tokio"] }
